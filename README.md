@@ -21,13 +21,26 @@ This program reads raw text from CMO (Collective Management Organization) dumps,
 4. Normalizes missing values to explicit placeholders such as `MISSING_ARTIST`, `MISSING_PUBLISHER`, and `MISSING_WRITER_NAME`.
 5. Extracts and masks sensitive fields for display, including `email` and `credit_card_number`.
 6. Searches the parsed records for a query and returns matches by `artist`, `writer`, or both.
-7. Writes each query result to `output/sample-output.json` with an `executed_at` timestamp.
+7. Writes each query result to `output/sample-output.json` with an `accessed_at` timestamp.
 
 ### Sensitive data handling
 The program masks sensitive values when they are present:
 - `email` is shown as a masked value such as `m***@sonybmg.com`
 - `credit_card_number` is shown as a masked value such as `**** **** **** 1111`
 - Missing values are stored as `MISSING_EMAIL` and `MISSING_CREDIT_CARD_NUMBER`
+
+### ALU login and admin access
+Before searching the catalogue, the program requires an ALU-valid email.
+The admin list is loaded from `input/raw-text.txt`, and the program supports two access paths:
+1. Choose an admin from the listed entries
+2. Enter an ALU email directly
+
+Only ALU email domains are accepted:
+- `@alueducation.com`
+- `@alumni.alueducation.com`
+- `@si.alueducation.com`
+
+Non-ALU admins or non-ALU email entries are rejected and cannot proceed to the search menu.
 
 ### Search behavior
 A query can be:
@@ -49,13 +62,19 @@ Run the program interactively:
 python3 src/main.py
 ```
 
-Then type a search query at the prompt, or enter `exit`, `quit`, or `q` to stop.
+You will first be prompted to authenticate. You can either:
+- select an admin from the list loaded from `input/raw-text.txt`
+- enter an ALU email directly
+
+After successful login, you can type a search query at the prompt, or enter `exit`, `quit`, or `q` to stop.
 
 Run a single query without interactive input:
 
 ```bash
 python3 src/main.py "Taylor Swift"
 ```
+
+> The single-query path is still available, but the login gate is enforced in interactive mode.
 
 ### Output format
 Each run prints a JSON payload to the terminal and appends the same payload to `output/sample-output.json`.
@@ -85,6 +104,7 @@ Example fields in a saved result:
       "urls": ["https://sesac.com/repertory?q=uptown+funk"],
       "email": "m***@sonybmg.com",
       "credit_card_number": "**** **** **** 1111",
+      "accessed_by": "a***@alueducation.com",
       "matched_by": ["writer"],
       "matched_writers": ["Mark Ronson"]
     }
@@ -94,7 +114,7 @@ Example fields in a saved result:
     "query_total_unclaimed": 15722.94,
     "records_found": 1
   },
-  "executed_at": "2026-05-24T13:52:16+00:00"
+  "accessed_at": "2026-05-24T13:52:16+00:00"
 }
 ```
 

@@ -20,6 +20,7 @@ PHONE_PATTERN = re.compile(r'(?:(?:\+\d{1,3}[\s-]?)?(?:\(?\d{2,4}\)?[\s\-.]?){1,
 URL_PATTERN = re.compile(r'https?://[^\s<>"]+')
 EMAIL_PATTERN = re.compile(r'(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b')
 CREDIT_CARD_PATTERN = re.compile(r'(?<!\d)(?:\d[ -]*?){13,19}(?!\d)')
+ALU_EMAIL_DOMAINS = {'alueducation.com', 'alumni.alueducation.com', 'si.alueducation.com'}
 
 
 def clean_text(value):
@@ -292,6 +293,150 @@ def extract_urls(block):
     return urls
 
 
+def is_valid_email_format(email):
+    """Return True only for properly formed email addresses."""
+    email = clean_text(email)
+    if not email or '@' not in email:
+        return False
+
+    local, domain = email.rsplit('@', 1)
+    if not local or not domain:
+        return False
+    if local.startswith('.') or local.endswith('.') or '..' in local:
+        return False
+    if domain.startswith('.') or domain.endswith('.') or '..' in domain:
+        return False
+    if len(local) > 64 or len(domain) > 255:
+        return False
+
+    return bool(re.fullmatch(r'[A-Za-z0-9._%+-]+', local)) and bool(re.fullmatch(r'[A-Za-z0-9.-]+\.[A-Za-z]{2,}', domain))
+
+
+def is_alu_email(email):
+    """Return True when the address is a properly formed ALU email."""
+    email = clean_text(email).lower()
+    if not email or '@' not in email:
+        return False
+
+    local, domain = email.rsplit('@', 1)
+    return domain in ALU_EMAIL_DOMAINS and is_valid_email_format(email)
+
+
+def parse_admin_line(line):
+    """Parse a single admin line from the raw-text input."""
+    line = clean_text(line)
+    if not line:
+        return None
+
+    line = re.sub(r'^-\s*', '', line)
+    email_match = re.search(r'(?i)email:\s*([^|]+)', line)
+    name_match = re.search(r'(?i)name:\s*([^|]+)', line)
+    role_match = re.search(r'(?i)role:\s*([^|]+)', line)
+
+    if email_match:
+        email = clean_text(email_match.group(1))
+    else:
+        email_match = re.search(r'(?i)([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})', line)
+        email = clean_text(email_match.group(1)) if email_match else ''
+
+    if not email:
+        return None
+
+    return {
+        'name': clean_text(name_match.group(1)) if name_match else 'Admin',
+        'email': email.lower(),
+        'role': clean_text(role_match.group(1)) if role_match else 'Unknown',
+    }
+
+
+def load_admins_from_text(text):
+    """Load admin entries defined in the raw-text input."""
+    admins = []
+    in_admins = False
+
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if stripped.upper() == 'ADMINS:':
+            in_admins = True
+            continue
+        if in_admins and stripped.startswith('--- RECORD'):
+            break
+        if in_admins:
+            admin = parse_admin_line(stripped)
+            if admin:
+                admins.append(admin)
+
+    return admins
+
+
+def build_admin_menu(admins):
+    """Render the admin menu for login."""
+    if not admins:
+        return 'No admins found in the raw-text input. Enter an ALU email to continue.'
+
+    options = ['Available admins:']
+    for index, admin in enumerate(admins, start=1):
+        status = 'ALU' if is_alu_email(admin['email']) else 'NON-ALU'
+        options.append(f"{index}. {admin['name']} ({admin['email']}) [{status}]")
+    options.append('Or enter an ALU email address to continue.')
+    return '\n'.join(options)
+
+
+def resolve_login_choice(choice, admins):
+    """Resolve a user login selection to an approved ALU email address."""
+    choice = clean_text(choice)
+    if not choice:
+        return None
+
+    if choice.lower() in {'exit', 'quit', 'q'}:
+        return None
+
+    if choice.isdigit():
+        index = int(choice) - 1
+        if 0 <= index < len(admins):
+            admin = admins[index]
+            return admin['email'] if is_alu_email(admin['email']) else None
+        return None
+
+    return choice.lower() if is_alu_email(choice) else None
+
+
+def authenticate_login(admins):
+    """Prompt the user for an admin selection or ALU email and return the approved email."""
+    print(build_admin_menu(admins))
+
+    while True:
+        login_value = input('\nSelect an admin number or enter an ALU email (or type exit): ').strip()
+        if login_value.lower() in {'exit', 'quit', 'q'}:
+            print('Login cancelled.')
+            return None
+
+        email = resolve_login_choice(login_value, admins)
+        if email:
+            print(f'Login accepted for {email}.')
+            return email
+
+        if login_value.isdigit():
+            print('Access denied: the selected admin is not an ALU email address.')
+        else:
+            print('Access denied: only ALU email addresses are permitted.')
+
+
+def parse_cli_args(argv):
+    """Parse command-line arguments for login and query input."""
+    if not argv:
+        return None, None
+
+    if argv[0] == '--email':
+        email = clean_text(argv[1]) if len(argv) > 1 else None
+        query = ' '.join(argv[2:]) if len(argv) > 2 else None
+        return email, query
+
+    return None, ' '.join(argv)
+
+
 def extract_email(block):
     """Extract the first email address from the record block."""
     matches = EMAIL_PATTERN.findall(block)
@@ -528,6 +673,13 @@ def load_records():
     return parse_records(INPUT_PATH.read_text(encoding='utf-8'))
 
 
+def load_admins():
+    """Load admin entries from the raw-text input file."""
+    if not INPUT_PATH.exists():
+        raise FileNotFoundError(f'Input file not found: {INPUT_PATH}')
+    return load_admins_from_text(INPUT_PATH.read_text(encoding='utf-8'))
+
+
 def load_saved_results():
     """Load persisted query history, tolerating empty or invalid files."""
     if not OUTPUT_PATH.exists() or OUTPUT_PATH.stat().st_size == 0:
@@ -553,19 +705,46 @@ def write_result(result):
     OUTPUT_PATH.write_text(json.dumps(saved_results, indent=2, ensure_ascii=False), encoding='utf-8')
 
 
-def run_query(query):
+def run_query(query, accessed_by=None):
     """Load records, run the search, persist the result, and print it."""
     records = load_records()
     result = search_records(records, query)
-    result['executed_at'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    result['accessed_by'] = mask_email(accessed_by)
+    result['accessed_at'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     write_result(result)
     print(json.dumps(result, indent=2, ensure_ascii=False))
 
 
 def main():
     """Run the CLI either with a positional query or an interactive prompt."""
+    admins = load_admins()
+
     if len(sys.argv) > 1:
-        run_query(sys.argv[1])
+        login_email, query = parse_cli_args(sys.argv[1:])
+
+        if login_email and not is_alu_email(login_email):
+            print('Access denied: only ALU email addresses are permitted.')
+            return
+
+        if not login_email:
+            login_email = authenticate_login(admins)
+            if login_email is None:
+                return
+
+        if not query:
+            query = input('\nEnter search query (or type exit): ').strip()
+
+        if query.lower() in {'exit', 'quit', 'q'}:
+            return
+        if not query:
+            print('Please enter a search query.')
+            return
+
+        run_query(query, login_email)
+        return
+
+    login_email = authenticate_login(admins)
+    if login_email is None:
         return
 
     while True:
@@ -575,7 +754,7 @@ def main():
         if not query:
             print('Please enter a search query.')
             continue
-        run_query(query)
+        run_query(query, login_email)
 
 
 if __name__ == '__main__':
