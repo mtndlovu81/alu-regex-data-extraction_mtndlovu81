@@ -1,0 +1,5156 @@
+[
+  {
+    "query": "Drake",
+    "records": [
+      {
+        "artist": "Drake ft. Future",
+        "work_title": "MISSING_WORK_TITLE",
+        "amount": 4520.1,
+        "publisher": [
+          "Sony Music Publishing",
+          "EMI April Music"
+        ],
+        "writers": [
+          {
+            "name": "Aubrey Graham",
+            "ipi": "00579896321",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 2260.05,
+            "claimed": false
+          },
+          {
+            "name": "Nayvadius Wilburn",
+            "ipi": "579341208",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 2260.05,
+            "claimed": false
+          }
+        ],
+        "source": "raw-text",
+        "phone_numbers": [],
+        "urls": [
+          "https://themlc.com/dispute/T0345246801"
+        ],
+        "email": "a***@pgraham.com",
+        "credit_card_number": "**** **** **** 3410",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 4520.1,
+      "query_total_unclaimed": 4520.1,
+      "records_found": 1
+    },
+    "accessed_by": "e***@si.alueducation.com",
+    "accessed_at": "2026-05-24T22:12:03+00:00"
+  },
+  {
+    "query": "swift",
+    "records": [
+      {
+        "artist": "Taylor Swift",
+        "work_title": "Anti-Hero (Radio Edit) [Remaster]",
+        "amount": 12099.47,
+        "publisher": [
+          "Republic Records"
+        ],
+        "writers": [
+          {
+            "name": "Taylor Alison Swift",
+            "ipi": "00412835901",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 6049.74,
+            "claimed": false
+          },
+          {
+            "name": "Richard Shellback",
+            "ipi": "00299014788",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 6049.74,
+            "claimed": false
+          }
+        ],
+        "source": "SOCAN_FEED",
+        "phone_numbers": [
+          "20240315-001",
+          "+1 (615) 555-0182"
+        ],
+        "urls": [
+          "https://socan.com/claim?work=T9218473025&batch=BATCH-20240315-001"
+        ],
+        "email": "t***@swifteramanagement.com",
+        "credit_card_number": "**** **** **** 5559",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Taylor Alison Swift"
+        ]
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 6049.74,
+      "query_total_unclaimed": 6049.74,
+      "records_found": 1
+    },
+    "accessed_by": "e***@si.alueducation.com",
+    "accessed_at": "2026-05-24T22:12:10+00:00"
+  },
+  {
+    "query": "blvck",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "e***@si.alueducation.com",
+    "accessed_at": "2026-05-24T22:12:23+00:00"
+  },
+  {
+    "query": "bruno",
+    "records": [
+      {
+        "artist": "Bruno Mars",
+        "work_title": "Uptown Funk",
+        "amount": 31445.88,
+        "publisher": [
+          "MISSING_PUBLISHER"
+        ],
+        "writers": [
+          {
+            "name": "Mark Ronson",
+            "ipi": "00305912840",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 15722.94,
+            "claimed": false
+          },
+          {
+            "name": "Bruno Mars",
+            "ipi": "00418276539",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 15722.94,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+1 310 555 0020",
+          "+44 7911 123456"
+        ],
+        "urls": [
+          "https://sesac.com/repertory?q=uptown+funk"
+        ],
+        "email": "m***@sonybmg.com",
+        "credit_card_number": "**** **** **** 1844",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Bruno Mars"
+        ]
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 15722.94,
+      "query_total_unclaimed": 15722.94,
+      "records_found": 1
+    },
+    "accessed_by": "k***@alueducation.com",
+    "accessed_at": "2026-05-24T22:13:48+00:00"
+  },
+  {
+    "query": "maroon5",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "k***@alueducation.com",
+    "accessed_at": "2026-05-24T22:13:59+00:00"
+  },
+  {
+    "query": "sam smith",
+    "records": [
+      {
+        "artist": "Phoebe Bridgers feat. Muna, Marina, Sam Smith",
+        "work_title": "Golden Thread",
+        "amount": 11176.13,
+        "publisher": [
+          "Atlantic Records"
+        ],
+        "writers": [
+          {
+            "name": "Phoebe Bridgers Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 5588.06,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 5588.06,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+27 11 555 5593"
+        ],
+        "urls": [
+          "https://gzcbtz.com/claim/xitbheu"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 6842",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Lorde x Sam Smith\"",
+        "work_title": "Echoes of You",
+        "amount": 52801.86,
+        "publisher": [
+          "Interscope Records"
+        ],
+        "writers": [
+          {
+            "name": "Lorde Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 26400.93,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 26400.93,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://wjcpusv.com/claim/tleawg"
+        ],
+        "email": "c***@rightsagency.io",
+        "credit_card_number": "**** **** **** 7660",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Kaytranada feat. Sam Smith, Billie Eilish",
+        "work_title": "Blue Design",
+        "amount": 52242.86,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Kaytranada Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 26121.43,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 26121.43,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://irsgial.com/claim/odbmyfl"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 2396",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "December Window",
+        "amount": 20059.88,
+        "publisher": [
+          "Warner Chappell"
+        ],
+        "writers": [
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 20059.88,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+31 20 555 3582"
+        ],
+        "urls": [
+          "https://dahyclubwzc.com/claim/byzxhqoj",
+          "https://buma.nl/claim/byzxhqoj"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 6260",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith\"",
+        "work_title": "Scarlet Lane",
+        "amount": 42680.89,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Ava Thompson",
+            "ipi": "00311234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21340.44,
+            "claimed": false
+          },
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21340.44,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (310) 555-4881"
+        ],
+        "urls": [
+          "https://thooegxgxyfo.com/claim/wnqpicz",
+          "https://socan.com/claim/wnqpicz"
+        ],
+        "email": "r***@rightsagency.io",
+        "credit_card_number": "**** **** **** 6764",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "The Last Call",
+        "amount": 96129.73,
+        "publisher": [
+          "Republic Records"
+        ],
+        "writers": [
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 96129.73,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+1 (310) 555-4440"
+        ],
+        "urls": [
+          "https://cpztwguc.com/claim/qahvy"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 9652",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Coldplay x Sam Smith",
+        "work_title": "Echoes of You",
+        "amount": 9046.02,
+        "publisher": [
+          "Parlophone"
+        ],
+        "writers": [
+          {
+            "name": "Coldplay Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4523.01,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4523.01,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://iztrwz.com/claim/iqned",
+          "https://apraamcos.com.au/claim/iqned"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 2075",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith feat. Muna, Arctic Monkeys",
+        "work_title": "Tinsel and Fire",
+        "amount": 61865.18,
+        "publisher": [
+          "Kobalt Music"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30932.59,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30932.59,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://soobqyzmk.com/claim/cjjxtmxs"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 8094",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "Skyline Frame",
+        "amount": 25296.56,
+        "publisher": [
+          "Hopeless Records"
+        ],
+        "writers": [
+          {
+            "name": "Ava Thompson",
+            "ipi": "00311234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 8432.19,
+            "claimed": false
+          },
+          {
+            "name": "Logan Rivera",
+            "ipi": "00766789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 8432.19,
+            "claimed": false
+          },
+          {
+            "name": "Jordan Lee",
+            "ipi": "00400123456",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 8432.19,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://wvzoxtdvjpx.com/claim/ajgclv"
+        ],
+        "email": "p***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 5127",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith\"",
+        "work_title": "Into the Noise",
+        "amount": 97970.57,
+        "publisher": [
+          "Parlophone"
+        ],
+        "writers": [
+          {
+            "name": "Chloe Price",
+            "ipi": "00455678901",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 97970.57,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+1 (212) 555-4154"
+        ],
+        "urls": [
+          "https://hqaxjq.com/claim/baookz",
+          "https://buma.nl/claim/baookz"
+        ],
+        "email": "r***@rightsagency.io",
+        "credit_card_number": "**** **** **** 3702",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "Felt Like Home",
+        "amount": 63036.35,
+        "publisher": [
+          "Kobalt Music"
+        ],
+        "writers": [
+          {
+            "name": "Noah Patel",
+            "ipi": "00444567890",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 63036.35,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://jhmdbaij.com/claim/fczizusxd",
+          "https://prsformusic.com/claim/fczizusxd"
+        ],
+        "email": "p***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 9347",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith feat. Sabrina Carpenter, Taylor Swift, Stromae\"",
+        "work_title": "Leaf and Light",
+        "amount": 11966.82,
+        "publisher": [
+          "Sony ATV"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 5983.41,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 5983.41,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (310) 555-7692"
+        ],
+        "urls": [
+          "https://jfzzvornz.com/claim/vnipzig",
+          "https://themlc.com/claim/vnipzig"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 3969",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Sam Smith\"",
+        "work_title": "Long Way Home",
+        "amount": 28673.26,
+        "publisher": [
+          "Island Records"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 9557.75,
+            "claimed": false
+          },
+          {
+            "name": "Isaac Green",
+            "ipi": "00688901234",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 9557.75,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 9557.75,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (310) 555-1305"
+        ],
+        "urls": [
+          "https://sxvtic.com/claim/hmlts"
+        ],
+        "email": "p***@rightsagency.io",
+        "credit_card_number": "**** **** **** 2270",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith\"",
+        "work_title": "Up All Night",
+        "amount": 44521.7,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 14840.57,
+            "claimed": false
+          },
+          {
+            "name": "Zara Bell",
+            "ipi": "00377890123",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 14840.57,
+            "claimed": false
+          },
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 14840.57,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+49 30 555 1331"
+        ],
+        "urls": [
+          "https://gykevydqzv.com/claim/nkrzkyezhi"
+        ],
+        "email": "c***@artistcare.com",
+        "credit_card_number": "**** **** **** 4128",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sabrina Carpenter x Sam Smith",
+        "work_title": "Electric Summer",
+        "amount": 43711.2,
+        "publisher": [
+          "Kobalt Music"
+        ],
+        "writers": [
+          {
+            "name": "Sabrina Carpenter Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21855.6,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21855.6,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+27 11 555 6738"
+        ],
+        "urls": [
+          "https://jkytrynmktni.com/claim/qqyjxuny"
+        ],
+        "email": "c***@artistcare.com",
+        "credit_card_number": "**** **** **** 8945",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith feat. Drake, BTS",
+        "work_title": "Sundown Motel",
+        "amount": 17548.8,
+        "publisher": [
+          "RCA Records"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8774.4,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8774.4,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://vcssifahhky.com/claim/wtyxoz",
+          "https://prsformusic.com/claim/wtyxoz"
+        ],
+        "email": "c***@indierights.co",
+        "credit_card_number": "**** **** **** 7815",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      },
+      {
+        "artist": "Nina Nesbitt feat. Tame Impala, Sam Smith, Calvin Harris",
+        "work_title": "Love in Stereo",
+        "amount": 44598.2,
+        "publisher": [
+          "Universal Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Nina Nesbitt Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 22299.1,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 22299.1,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+1 (310) 555-3024"
+        ],
+        "urls": [
+          "https://hbmhzcmzc.com/claim/usvrwekte"
+        ],
+        "email": "r***@sonicrights.com",
+        "credit_card_number": "**** **** **** 9794",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Suki Waterhouse x Sam Smith\"",
+        "work_title": "Skyline Frame",
+        "amount": 48295.61,
+        "publisher": [
+          "RCA Records"
+        ],
+        "writers": [
+          {
+            "name": "Suki Waterhouse Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 24147.8,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 24147.8,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+27 11 555 4427"
+        ],
+        "urls": [
+          "https://dkoytlctm.com/claim/qzfzoj",
+          "https://socan.com/claim/qzfzoj"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 0290",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith\"",
+        "work_title": "When the Sun Drops",
+        "amount": 68800.83,
+        "publisher": [
+          "Def Jam"
+        ],
+        "writers": [
+          {
+            "name": "Ari Sanchez",
+            "ipi": "00711234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 22933.61,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 22933.61,
+            "claimed": false
+          },
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 22933.61,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+91 22 555 5204"
+        ],
+        "urls": [
+          "https://zmoxwwwsvkoy.com/claim/nxuieu"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 5417",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith x MGMT\"",
+        "work_title": "Airplane Mode",
+        "amount": 25323.45,
+        "publisher": [
+          "Mosaert Label"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 12661.72,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 12661.72,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+49 30 555 8220"
+        ],
+        "urls": [
+          "https://zxydspzi.com/claim/olvpdtzv",
+          "https://socan.com/claim/olvpdtzv"
+        ],
+        "email": "r***@indierights.co",
+        "credit_card_number": "**** **** **** 2567",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "Love in Stereo",
+        "amount": 86000.99,
+        "publisher": [
+          "Republic Records"
+        ],
+        "writers": [
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 28667.0,
+            "claimed": false
+          },
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 28667.0,
+            "claimed": false
+          },
+          {
+            "name": "Chloe Price",
+            "ipi": "00455678901",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 28667.0,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://hkybrskisx.com/claim/owdoxcqiu"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 5116",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "Parallel Lovers",
+        "amount": 84323.21,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 42161.6,
+            "claimed": false
+          },
+          {
+            "name": "Isaac Green",
+            "ipi": "00688901234",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 42161.6,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (310) 555-6425"
+        ],
+        "urls": [
+          "https://ktqujbyf.com/claim/litchv"
+        ],
+        "email": "r***@sonicrights.com",
+        "credit_card_number": "**** **** **** 2112",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith feat. Stromae, Nina Nesbitt",
+        "work_title": "Paris in June",
+        "amount": 22365.32,
+        "publisher": [
+          "Universal Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 11182.66,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 11182.66,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+44 20 7946 5743"
+        ],
+        "urls": [
+          "https://yitiixiuuras.com/claim/mqloo",
+          "https://buma.nl/claim/mqloo"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 9050",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Yuna feat. Sam Smith\"",
+        "work_title": "Moonlit Avenue",
+        "amount": 46228.17,
+        "publisher": [
+          "Domino Recording Company"
+        ],
+        "writers": [
+          {
+            "name": "Yuna Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 23114.08,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 23114.08,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+31 20 555 9062"
+        ],
+        "urls": [
+          "https://oxutxrqab.com/claim/mmvtdugrg"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 6983",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "Hollow Bell",
+        "amount": 83715.94,
+        "publisher": [
+          "Def Jam"
+        ],
+        "writers": [
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 27905.31,
+            "claimed": false
+          },
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 27905.31,
+            "claimed": false
+          },
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 27905.31,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+49 30 555 2207"
+        ],
+        "urls": [
+          "https://nzzxtdfwxbr.com/claim/gaptthncq"
+        ],
+        "email": "p***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 2422",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith\"",
+        "work_title": "Neon Harbor",
+        "amount": 30886.39,
+        "publisher": [
+          "Domino Recording Company"
+        ],
+        "writers": [
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 15443.2,
+            "claimed": false
+          },
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 15443.2,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+27 11 555 7994"
+        ],
+        "urls": [
+          "https://lhejoqlm.com/claim/goeof"
+        ],
+        "email": "p***@musiclabel.com",
+        "credit_card_number": "**** **** **** 3945",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith",
+        "work_title": "Gold Dust",
+        "amount": 49018.6,
+        "publisher": [
+          "Caroline International"
+        ],
+        "writers": [
+          {
+            "name": "Ava Thompson",
+            "ipi": "00311234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 16339.53,
+            "claimed": false
+          },
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 16339.53,
+            "claimed": false
+          },
+          {
+            "name": "Soren Vale",
+            "ipi": "00400123456",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 16339.53,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://saxwhocldhqd.com/claim/dacwmke"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 0436",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Florence + The Machine x Sam Smith\"",
+        "work_title": "Better Days",
+        "amount": 92273.94,
+        "publisher": [
+          "Polydor Records"
+        ],
+        "writers": [
+          {
+            "name": "Florence + The Machine Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 46136.97,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 46136.97,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (212) 555-5808"
+        ],
+        "urls": [
+          "https://svynce.com/claim/aiuseauy",
+          "https://prsformusic.com/claim/aiuseauy"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 0676",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Bruno Mars feat. Sam Smith",
+        "work_title": "Remix at Dawn",
+        "amount": 9158.0,
+        "publisher": [
+          "Skint Records"
+        ],
+        "writers": [
+          {
+            "name": "Bruno Mars Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4579.0,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4579.0,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+31 20 555 7135"
+        ],
+        "urls": [
+          "https://dxrvguzj.com/claim/dralryvx",
+          "https://themlc.com/claim/dralryvx"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 5833",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sia feat. Sam Smith, Florence + The Machine, Lapsley",
+        "work_title": "Northbound",
+        "amount": 78046.1,
+        "publisher": [
+          "Mosaert Label"
+        ],
+        "writers": [
+          {
+            "name": "Sia Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 39023.05,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 39023.05,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+44 20 7946 9616"
+        ],
+        "urls": [
+          "https://byymsqjnqfy.com/claim/haegqiismk"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 1727",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"FKA twigs feat. Sam Smith, Rihanna, Arctic Monkeys\"",
+        "work_title": "Bright Lights",
+        "amount": 62396.4,
+        "publisher": [
+          "Island Records"
+        ],
+        "writers": [
+          {
+            "name": "FKA twigs Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31198.2,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31198.2,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+91 22 555 6081"
+        ],
+        "urls": [
+          "https://lupwlmgm.com/claim/aylug"
+        ],
+        "email": "p***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 5702",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Miley Cyrus feat. Sam Smith, Kali Uchis, Marina",
+        "work_title": "Signal Fire",
+        "amount": 37397.11,
+        "publisher": [
+          "Warner Chappell"
+        ],
+        "writers": [
+          {
+            "name": "Miley Cyrus Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18698.56,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18698.56,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (310) 555-1848"
+        ],
+        "urls": [
+          "https://wiazyd.com/claim/lombfcmf"
+        ],
+        "email": "p***@rightsagency.io",
+        "credit_card_number": "**** **** **** 6615",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Sam Smith x Kendrick Lamar\"",
+        "work_title": "Second Wind",
+        "amount": 37153.11,
+        "publisher": [
+          "Warner Chappell"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18576.56,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18576.56,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+49 30 555 6641"
+        ],
+        "urls": [
+          "https://fgbaxzsjnyun.com/claim/yaspm"
+        ],
+        "email": "r***@sonicrights.com",
+        "credit_card_number": "**** **** **** 0623",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Sam Smith feat. Adele, Miley Cyrus, The National\"",
+        "work_title": "Felt Like Home",
+        "amount": 50199.4,
+        "publisher": [
+          "Skint Records"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25099.7,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25099.7,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://dsoxvajrmi.com/claim/mdnwybxeeq"
+        ],
+        "email": "r***@rightsagency.io",
+        "credit_card_number": "**** **** **** 9659",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Sam Smith Songwriter"
+        ]
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 1521697.54,
+      "query_total_unclaimed": 1521697.54,
+      "records_found": 34
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:31:19+00:00"
+  },
+  {
+    "query": "doja",
+    "records": [
+      {
+        "artist": "Doja Cat feat. Drake, Mitski, Kendrick Lamar",
+        "work_title": "Cherry Bloom",
+        "amount": 57489.74,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Doja Cat Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 28744.87,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 28744.87,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+44 20 7946 1381"
+        ],
+        "urls": [
+          "https://ztxwsmzy.com/claim/ottmitxty"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 5390",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Doja Cat Songwriter"
+        ]
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Static Bloom",
+        "amount": 7279.81,
+        "publisher": [
+          "Big Beat"
+        ],
+        "writers": [
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 2426.6,
+            "claimed": false
+          },
+          {
+            "name": "Zara Bell",
+            "ipi": "00377890123",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 2426.6,
+            "claimed": false
+          },
+          {
+            "name": "Noah Patel",
+            "ipi": "00444567890",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 2426.6,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (212) 555-8004"
+        ],
+        "urls": [
+          "https://limaafrdafky.com/claim/yydmqmdo"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 0028",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat x FKA twigs",
+        "work_title": "Walk in the Rain",
+        "amount": 61681.52,
+        "publisher": [
+          "Universal Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Doja Cat Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30840.76,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30840.76,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://xkplrjzd.com/claim/llzvstmjq"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 0152",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Doja Cat Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Low Tide",
+        "amount": 71916.52,
+        "publisher": [
+          "Aesir Music"
+        ],
+        "writers": [
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35958.26,
+            "claimed": false
+          },
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35958.26,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://gvphjpnbtq.com/claim/vylsgqjd"
+        ],
+        "email": "r***@sonicrights.com",
+        "credit_card_number": "**** **** **** 6169",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Rihanna feat. Muna, Doja Cat, Tame Impala\"",
+        "work_title": "Golden Hour",
+        "amount": 85695.3,
+        "publisher": [
+          "Modular Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Rihanna Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 42847.65,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 42847.65,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+31 20 555 2986"
+        ],
+        "urls": [
+          "https://wzjbxkqq.com/claim/husfdkuoay"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 2705",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Nina Nesbitt feat. Lapsley, Dua Lipa, Doja Cat",
+        "work_title": "Tinsel and Fire",
+        "amount": 31594.0,
+        "publisher": [
+          "Aesir Music"
+        ],
+        "writers": [
+          {
+            "name": "Nina Nesbitt Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 15797.0,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 15797.0,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://nqzdvlul.com/claim/fwqwka"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 8685",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Transit Light",
+        "amount": 59440.83,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 19813.61,
+            "claimed": false
+          },
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 19813.61,
+            "claimed": false
+          },
+          {
+            "name": "Ari Sanchez",
+            "ipi": "00711234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 19813.61,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+1 (212) 555-6355"
+        ],
+        "urls": [
+          "https://dazhna.com/claim/byqdfepdvk"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 7839",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Janelle Monae x Doja Cat\"",
+        "work_title": "Heart of the City",
+        "amount": 61452.03,
+        "publisher": [
+          "Def Jam"
+        ],
+        "writers": [
+          {
+            "name": "Janelle Monae Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30726.02,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30726.02,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+31 20 555 6270"
+        ],
+        "urls": [
+          "https://fafrheyo.com/claim/fxmqmd"
+        ],
+        "email": "c***@labelhouse.net",
+        "credit_card_number": "**** **** **** 5119",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Summer Echo",
+        "amount": 42603.19,
+        "publisher": [
+          "EMI Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Logan Rivera",
+            "ipi": "00766789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 14201.06,
+            "claimed": false
+          },
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 14201.06,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 14201.06,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://hlszlgrmw.com/claim/wtivmrw"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 2015",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "The Solstice",
+        "amount": 89089.57,
+        "publisher": [
+          "Big Beat"
+        ],
+        "writers": [
+          {
+            "name": "Noah Patel",
+            "ipi": "00444567890",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 44544.78,
+            "claimed": false
+          },
+          {
+            "name": "Ethan Brooks",
+            "ipi": "00688901234",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 44544.78,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+1 (310) 555-3672"
+        ],
+        "urls": [
+          "https://ccybbgoigct.com/claim/sgoyxk",
+          "https://apraamcos.com.au/claim/sgoyxk"
+        ],
+        "email": "p***@sonicrights.com",
+        "credit_card_number": "**** **** **** 3998",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat feat. Riton\"",
+        "work_title": "Northbound",
+        "amount": 42808.4,
+        "publisher": [
+          "Aesir Music"
+        ],
+        "writers": [
+          {
+            "name": "Doja Cat Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21404.2,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21404.2,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+44 20 7946 4805"
+        ],
+        "urls": [
+          "https://qwtrujhy.com/claim/udlpywxk"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 8703",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Doja Cat Songwriter"
+        ]
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Hollow Bell",
+        "amount": 57224.42,
+        "publisher": [
+          "Sony Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 57224.42,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://dndremzqs.com/claim/thcpvrkgon"
+        ],
+        "email": "p***@rightsagency.io",
+        "credit_card_number": "**** **** **** 8921",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Jon Bellion feat. Doja Cat, Kaytranada, Sabrina Carpenter",
+        "work_title": "Falling Stars",
+        "amount": 48680.58,
+        "publisher": [
+          "Parlophone"
+        ],
+        "writers": [
+          {
+            "name": "Jon Bellion Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 24340.29,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 24340.29,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://ifrwokja.com/claim/covvtm"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 7904",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Blue Design",
+        "amount": 56558.66,
+        "publisher": [
+          "Sony ATV"
+        ],
+        "writers": [
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 18852.89,
+            "claimed": false
+          },
+          {
+            "name": "Jordan Lee",
+            "ipi": "00400123456",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 18852.89,
+            "claimed": false
+          },
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 18852.89,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+27 11 555 5069"
+        ],
+        "urls": [
+          "https://ggqjywgyf.com/claim/mjqrewfop"
+        ],
+        "email": "c***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 2118",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Cobalt Blue",
+        "amount": 75588.06,
+        "publisher": [
+          "Columbia Records"
+        ],
+        "writers": [
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 25196.02,
+            "claimed": false
+          },
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 25196.02,
+            "claimed": false
+          },
+          {
+            "name": "Noah Patel",
+            "ipi": "00444567890",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 25196.02,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+27 11 555 1468"
+        ],
+        "urls": [
+          "https://heloypzs.com/claim/aoceqqo"
+        ],
+        "email": "r***@rightsagency.io",
+        "credit_card_number": "**** **** **** 6408",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Golden Thread",
+        "amount": 78425.33,
+        "publisher": [
+          "Columbia Records"
+        ],
+        "writers": [
+          {
+            "name": "Jordan Lee",
+            "ipi": "00400123456",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 78425.33,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+91 22 555 5984"
+        ],
+        "urls": [
+          "https://tdnubq.com/claim/jqkmtearf"
+        ],
+        "email": "c***@labelhouse.net",
+        "credit_card_number": "**** **** **** 4520",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Dancing in Blue",
+        "amount": 21311.05,
+        "publisher": [
+          "Polydor Records"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 10655.52,
+            "claimed": false
+          },
+          {
+            "name": "Leo Adams",
+            "ipi": "00544567890",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 10655.52,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (310) 555-8116"
+        ],
+        "urls": [
+          "https://ctsuyippamnc.com/claim/jtpwzvnfuk"
+        ],
+        "email": "p***@artistcare.com",
+        "credit_card_number": "**** **** **** 1661",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat feat. The 1975",
+        "work_title": "Firefly Hours",
+        "amount": 68796.83,
+        "publisher": [
+          "Caroline International"
+        ],
+        "writers": [
+          {
+            "name": "Doja Cat Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 34398.42,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 34398.42,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (212) 555-4176"
+        ],
+        "urls": [
+          "https://qhszkjphjalu.com/claim/ygnlxz"
+        ],
+        "email": "c***@rightsagency.io",
+        "credit_card_number": "**** **** **** 0828",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Doja Cat Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Drake feat. Janelle Monae, Doja Cat, Kali Uchis\"",
+        "work_title": "The Solstice",
+        "amount": 71699.02,
+        "publisher": [
+          "RCA Records"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35849.51,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35849.51,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+31 20 555 1396"
+        ],
+        "urls": [
+          "https://qfyvpddektl.com/claim/kgisdybp"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 3034",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Remix at Dawn",
+        "amount": 60096.46,
+        "publisher": [
+          "Republic Records"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30048.23,
+            "claimed": false
+          },
+          {
+            "name": "Isaac Green",
+            "ipi": "00688901234",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 30048.23,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+27 11 555 6030"
+        ],
+        "urls": [
+          "https://qadhxggzflq.com/claim/dwisurklwi"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 5038",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Neon Harbor",
+        "amount": 7878.95,
+        "publisher": [
+          "Sub Pop"
+        ],
+        "writers": [
+          {
+            "name": "Zara Bell",
+            "ipi": "00377890123",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 7878.95,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (310) 555-7658"
+        ],
+        "urls": [
+          "https://wqexbykhii.com/claim/skmiudcki",
+          "https://themlc.com/claim/skmiudcki"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 8814",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Riton feat. Doja Cat, Cigarettes After Sex\"",
+        "work_title": "Tangled Up",
+        "amount": 71978.49,
+        "publisher": [
+          "4AD"
+        ],
+        "writers": [
+          {
+            "name": "Riton Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35989.24,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35989.24,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://xjejrxryp.com/claim/idstbst",
+          "https://themlc.com/claim/idstbst"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 0216",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Signal Fire",
+        "amount": 34355.58,
+        "publisher": [
+          "Caroline International"
+        ],
+        "writers": [
+          {
+            "name": "Zara Bell",
+            "ipi": "00377890123",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 34355.58,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+31 20 555 1580"
+        ],
+        "urls": [
+          "https://crwsrbcfktv.com/claim/rrlygss"
+        ],
+        "email": "c***@artistcare.com",
+        "credit_card_number": "**** **** **** 0603",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Bruno Mars feat. Doja Cat, Mitski, Kali Uchis",
+        "work_title": "Broken Mirror",
+        "amount": 59467.79,
+        "publisher": [
+          "Big Beat"
+        ],
+        "writers": [
+          {
+            "name": "Bruno Mars Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 29733.9,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 29733.9,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+49 30 555 9640"
+        ],
+        "urls": [
+          "https://yzwhamycqslf.com/claim/rvoavmxc"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 7667",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Doja Cat\"",
+        "work_title": "Leaf and Light",
+        "amount": 29737.58,
+        "publisher": [
+          "Big Beat"
+        ],
+        "writers": [
+          {
+            "name": "Logan Rivera",
+            "ipi": "00766789012",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 29737.58,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+44 20 7946 6552"
+        ],
+        "urls": [
+          "https://yzrcxikgzm.com/claim/nlopgybj"
+        ],
+        "email": "c***@artistcare.com",
+        "credit_card_number": "**** **** **** 9241",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Kali Uchis feat. Suki Waterhouse, Doja Cat, Phoebe Bridgers\"",
+        "work_title": "Jade Pressure",
+        "amount": 8948.88,
+        "publisher": [
+          "Domino Recording Company"
+        ],
+        "writers": [
+          {
+            "name": "Kali Uchis Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4474.44,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4474.44,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+49 30 555 5646"
+        ],
+        "urls": [
+          "https://ujidbfxpixcq.com/claim/nmtdzvco"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 0394",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat",
+        "work_title": "Remix at Dawn",
+        "amount": 19430.33,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 9715.16,
+            "claimed": false
+          },
+          {
+            "name": "Theo Carter",
+            "ipi": "00622345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 9715.16,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://fcuiwne.com/claim/aleycz",
+          "https://socan.com/claim/aleycz"
+        ],
+        "email": "c***@labelhouse.net",
+        "credit_card_number": "**** **** **** 5649",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 1265840.68,
+      "query_total_unclaimed": 1265840.68,
+      "records_found": 27
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:31:37+00:00"
+  },
+  {
+    "query": "burna",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:31:50+00:00"
+  },
+  {
+    "query": "wizkid",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:31:58+00:00"
+  },
+  {
+    "query": "madonna",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:32:06+00:00"
+  },
+  {
+    "query": "tyla",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:32:15+00:00"
+  },
+  {
+    "query": "niki",
+    "records": [],
+    "summary": {
+      "writer_total_unclaimed": 0.0,
+      "query_total_unclaimed": 0.0,
+      "records_found": 0
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:32:33+00:00"
+  },
+  {
+    "query": "raye",
+    "records": [
+      {
+        "artist": "Raye",
+        "work_title": "Window Seat",
+        "amount": 63227.45,
+        "publisher": [
+          "Sony Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Ethan Brooks",
+            "ipi": "00688901234",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31613.72,
+            "claimed": false
+          },
+          {
+            "name": "Logan Rivera",
+            "ipi": "00766789012",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31613.72,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+31 20 555 5826"
+        ],
+        "urls": [
+          "https://umqazkeljox.com/claim/hnlolgz"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 4898",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "The National feat. Raye, Glass Animals, Sabrina Carpenter",
+        "work_title": "Lunar Archive",
+        "amount": 28352.4,
+        "publisher": [
+          "Parlophone"
+        ],
+        "writers": [
+          {
+            "name": "The National Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 14176.2,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 14176.2,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (310) 555-7890"
+        ],
+        "urls": [
+          "https://bqwgajomkl.com/claim/feblt"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 2251",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Raye feat. Nina Nesbitt\"",
+        "work_title": "Rooftop Signal",
+        "amount": 37173.63,
+        "publisher": [
+          "Sony Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Raye Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18586.82,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18586.82,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://ibjmkjalkss.com/claim/lwpehf",
+          "https://apraamcos.com.au/claim/lwpehf"
+        ],
+        "email": "p***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 8258",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Raye Songwriter"
+        ]
+      },
+      {
+        "artist": "MGMT x Raye",
+        "work_title": "Gold Dust",
+        "amount": 37789.39,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "MGMT Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18894.7,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18894.7,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+49 30 555 1843"
+        ],
+        "urls": [
+          "https://uyqlgtt.com/claim/zyctvdbbb"
+        ],
+        "email": "p***@rightsagency.io",
+        "credit_card_number": "**** **** **** 4086",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Raye",
+        "work_title": "Moonlit Avenue",
+        "amount": 88913.17,
+        "publisher": [
+          "Mosaert Label"
+        ],
+        "writers": [
+          {
+            "name": "Chloe Price",
+            "ipi": "00455678901",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 29637.72,
+            "claimed": false
+          },
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 29637.72,
+            "claimed": false
+          },
+          {
+            "name": "Ava Thompson",
+            "ipi": "00311234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 29637.72,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+1 (310) 555-3901"
+        ],
+        "urls": [
+          "https://tofjuuuyqql.com/claim/jcnwr",
+          "https://prsformusic.com/claim/jcnwr"
+        ],
+        "email": "p***@labelhouse.net",
+        "credit_card_number": "**** **** **** 4217",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Raye\"",
+        "work_title": "Felt Like Home",
+        "amount": 61020.75,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Ari Sanchez",
+            "ipi": "00711234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 20340.25,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 20340.25,
+            "claimed": false
+          },
+          {
+            "name": "Noah Patel",
+            "ipi": "00444567890",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 20340.25,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+91 22 555 8737"
+        ],
+        "urls": [
+          "https://csyovjemdj.com/claim/fkpxy"
+        ],
+        "email": "r***@indierights.co",
+        "credit_card_number": "**** **** **** 4235",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Janelle Monae feat. Raye\"",
+        "work_title": "Echoes of You",
+        "amount": 70564.11,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Janelle Monae Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35282.06,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35282.06,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+1 (212) 555-5880"
+        ],
+        "urls": [
+          "https://okdexiufd.com/claim/lvypznwugm",
+          "https://prsformusic.com/claim/lvypznwugm"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 9169",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Glass Animals feat. The Weeknd, Raye\"",
+        "work_title": "Tidal Shift",
+        "amount": 93023.09,
+        "publisher": [
+          "Columbia Records"
+        ],
+        "writers": [
+          {
+            "name": "Glass Animals Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 46511.54,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 46511.54,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+91 22 555 8689"
+        ],
+        "urls": [
+          "https://inrqsefwdor.com/claim/uwlfnccym"
+        ],
+        "email": "p***@artistcare.com",
+        "credit_card_number": "**** **** **** 6383",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Laufey feat. Raye",
+        "work_title": "Little Bird",
+        "amount": 29659.25,
+        "publisher": [
+          "Warner Chappell"
+        ],
+        "writers": [
+          {
+            "name": "Laufey Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 14829.62,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 14829.62,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+27 11 555 2353"
+        ],
+        "urls": [
+          "https://nkvqyvswfppv.com/claim/qnklgsxq"
+        ],
+        "email": "r***@sonicrights.com",
+        "credit_card_number": "**** **** **** 8057",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Phoebe Bridgers feat. Raye, Carly Rae Jepsen, Laufey",
+        "work_title": "King of the Road",
+        "amount": 72116.21,
+        "publisher": [
+          "Modular Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Phoebe Bridgers Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 36058.1,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 36058.1,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+44 20 7946 6590"
+        ],
+        "urls": [
+          "https://uxhbpjitf.com/claim/qexzpsz"
+        ],
+        "email": "p***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 6663",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Tinashe feat. Sia, Raye",
+        "work_title": "Strictly Business",
+        "amount": 52359.37,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Tinashe Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 26179.68,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 26179.68,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+1 (310) 555-6641"
+        ],
+        "urls": [
+          "https://khfsbc.com/claim/ozbswc"
+        ],
+        "email": "c***@labelhouse.net",
+        "credit_card_number": "**** **** **** 8400",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Raye\"",
+        "work_title": "Hollow Bell",
+        "amount": 57273.58,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 19091.19,
+            "claimed": false
+          },
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 19091.19,
+            "claimed": false
+          },
+          {
+            "name": "Jordan Lee",
+            "ipi": "00400123456",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 19091.19,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://udmlgeuwzbxv.com/claim/tktoyggbg"
+        ],
+        "email": "c***@indierights.co",
+        "credit_card_number": "**** **** **** 8125",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Tame Impala feat. Raye, Coldplay, Glass Animals",
+        "work_title": "Sundown Motel",
+        "amount": 21423.59,
+        "publisher": [
+          "Skint Records"
+        ],
+        "writers": [
+          {
+            "name": "Tame Impala Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 10711.8,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 10711.8,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://symzfrl.com/claim/xiwrvtxbp"
+        ],
+        "email": "p***@indierights.co",
+        "credit_card_number": "**** **** **** 6628",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Taylor Swift feat. Drake, Raye, Yuna\"",
+        "work_title": "Signal Fire",
+        "amount": 26281.1,
+        "publisher": [
+          "Polydor Records"
+        ],
+        "writers": [
+          {
+            "name": "Taylor Swift Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 13140.55,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 13140.55,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+91 22 555 9963"
+        ],
+        "urls": [
+          "https://dtlomj.com/claim/cigon"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 2056",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Raye\"",
+        "work_title": "Signal Fire",
+        "amount": 82631.78,
+        "publisher": [
+          "Universal Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 27543.93,
+            "claimed": false
+          },
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 27543.93,
+            "claimed": false
+          },
+          {
+            "name": "Ethan Brooks",
+            "ipi": "00688901234",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 27543.93,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+27 11 555 2924"
+        ],
+        "urls": [
+          "https://jhhgvtco.com/claim/hhwaugaq"
+        ],
+        "email": "r***@rightsagency.io",
+        "credit_card_number": "**** **** **** 8089",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Raye\"",
+        "work_title": "Blue Hour",
+        "amount": 60661.65,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 60661.65,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+1 (212) 555-8286"
+        ],
+        "urls": [
+          "https://nkzxvrxcymxy.com/claim/uwmrsg"
+        ],
+        "email": "c***@sonicrights.com",
+        "credit_card_number": "**** **** **** 9797",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Raye x BTS",
+        "work_title": "The Last Train",
+        "amount": 34805.01,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Raye Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 17402.5,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 17402.5,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+1 (310) 555-3134"
+        ],
+        "urls": [
+          "https://dsvwvtcekft.com/claim/kfigzewerg"
+        ],
+        "email": "c***@indierights.co",
+        "credit_card_number": "**** **** **** 3501",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Raye Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Raye\"",
+        "work_title": "Golden Hour",
+        "amount": 31666.83,
+        "publisher": [
+          "Hopeless Records"
+        ],
+        "writers": [
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 10555.61,
+            "claimed": false
+          },
+          {
+            "name": "Ari Sanchez",
+            "ipi": "00711234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 10555.61,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 10555.61,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://opqspn.com/claim/exkucjs"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 8056",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Tame Impala feat. Adele, Raye",
+        "work_title": "Wires and Dust",
+        "amount": 9598.14,
+        "publisher": [
+          "Sony Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Tame Impala Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4799.07,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4799.07,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://iduieecsb.com/claim/hbiiu"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 7180",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Carly Rae Jepsen feat. Kendrick Lamar, Raye, Mitski",
+        "work_title": "Up All Night",
+        "amount": 80549.09,
+        "publisher": [
+          "Polydor Records"
+        ],
+        "writers": [
+          {
+            "name": "Carly Rae Jepsen Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 40274.54,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 40274.54,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+44 20 7946 7806"
+        ],
+        "urls": [
+          "https://ldybumr.com/claim/ozxuzpa"
+        ],
+        "email": "p***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 5168",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Nina Nesbitt x Raye\"",
+        "work_title": "Cinder Bloom",
+        "amount": 89318.6,
+        "publisher": [
+          "Columbia Records"
+        ],
+        "writers": [
+          {
+            "name": "Nina Nesbitt Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 44659.3,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 44659.3,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://gytjdtuy.com/claim/wilpg"
+        ],
+        "email": "p***@syncworks.org",
+        "credit_card_number": "**** **** **** 6729",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Kendrick Lamar feat. The National, Raye",
+        "work_title": "Deep Water",
+        "amount": 62119.94,
+        "publisher": [
+          "Modular Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Kendrick Lamar Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31059.97,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31059.97,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+1 (310) 555-7044"
+        ],
+        "urls": [
+          "https://ivwxojesm.com/claim/dlqygz"
+        ],
+        "email": "p***@rightsagency.io",
+        "credit_card_number": "**** **** **** 1632",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Raye feat. The 1975, Haim, Cigarettes After Sex\"",
+        "work_title": "The Last Call",
+        "amount": 17617.34,
+        "publisher": [
+          "EMI Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Raye Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8808.67,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8808.67,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+27 11 555 7762"
+        ],
+        "urls": [
+          "https://dwwopvzltpo.com/claim/kbscqe"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 6452",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Raye Songwriter"
+        ]
+      },
+      {
+        "artist": "Muna x Raye",
+        "work_title": "A Place to Land",
+        "amount": 58771.17,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Muna Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 29385.58,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 29385.58,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://djshdldfal.com/claim/vedlge"
+        ],
+        "email": "p***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 1604",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Raye feat. Miley Cyrus, Lapsley",
+        "work_title": "Cherry Bloom",
+        "amount": 83818.83,
+        "publisher": [
+          "Atlantic Records"
+        ],
+        "writers": [
+          {
+            "name": "Raye Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 41909.42,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 41909.42,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+31 20 555 9041"
+        ],
+        "urls": [
+          "https://fguxbrizjfil.com/claim/njcytbl",
+          "https://buma.nl/claim/njcytbl"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 4314",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Raye Songwriter"
+        ]
+      },
+      {
+        "artist": "Raye",
+        "work_title": "Glass House",
+        "amount": 18096.42,
+        "publisher": [
+          "Domino Recording Company"
+        ],
+        "writers": [
+          {
+            "name": "Ethan Brooks",
+            "ipi": "00688901234",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 9048.21,
+            "claimed": false
+          },
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 9048.21,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+1 (212) 555-5673"
+        ],
+        "urls": [
+          "https://oghpyehjmg.com/claim/pmxgu",
+          "https://buma.nl/claim/pmxgu"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 9071",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Glass Animals feat. MGMT, Tinashe, Raye\"",
+        "work_title": "Better Days",
+        "amount": 97070.65,
+        "publisher": [
+          "Def Jam"
+        ],
+        "writers": [
+          {
+            "name": "Glass Animals Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 48535.32,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 48535.32,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://fshivejy.com/claim/nzxhzsmc"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 5135",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Raye feat. Kendrick Lamar, Florence + The Machine, FKA twigs",
+        "work_title": "Night Shift",
+        "amount": 51446.58,
+        "publisher": [
+          "Caroline International"
+        ],
+        "writers": [
+          {
+            "name": "Raye Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25723.29,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25723.29,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+44 20 7946 3181"
+        ],
+        "urls": [
+          "https://msbmwkfqagn.com/claim/gvyod"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 8306",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Raye Songwriter"
+        ]
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 1404918.43,
+      "query_total_unclaimed": 1404918.43,
+      "records_found": 28
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:32:44+00:00"
+  },
+  {
+    "query": "drake",
+    "records": [
+      {
+        "artist": "Lorde feat. Drake, Nina Nesbitt",
+        "work_title": "Up All Night",
+        "amount": 50307.38,
+        "publisher": [
+          "EMI Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Lorde Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25153.69,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25153.69,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://eeatoc.com/claim/lrtnzvmqmi"
+        ],
+        "email": "r***@indierights.co",
+        "credit_card_number": "**** **** **** 9940",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Lapsley feat. The National, Drake, Yuna",
+        "work_title": "Skyline Frame",
+        "amount": 17266.1,
+        "publisher": [
+          "EMI Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Lapsley Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8633.05,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8633.05,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+27 11 555 7515"
+        ],
+        "urls": [
+          "https://dtyiqoo.com/claim/fglorql"
+        ],
+        "email": "c***@labelhouse.net",
+        "credit_card_number": "**** **** **** 6614",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "Window Seat",
+        "amount": 67627.44,
+        "publisher": [
+          "Mosaert Label"
+        ],
+        "writers": [
+          {
+            "name": "Jordan Lee",
+            "ipi": "00400123456",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 67627.44,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://qmnntjd.com/claim/szzrfifuda"
+        ],
+        "email": "c***@sonicrights.com",
+        "credit_card_number": "**** **** **** 8244",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Sunset Frames",
+        "amount": 33147.85,
+        "publisher": [
+          "Aesir Music"
+        ],
+        "writers": [
+          {
+            "name": "Leo Adams",
+            "ipi": "00544567890",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 33147.85,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+31 20 555 3954"
+        ],
+        "urls": [
+          "https://georspxzvhig.com/claim/ivodwqsjgm"
+        ],
+        "email": "c***@rightsagency.io",
+        "credit_card_number": "**** **** **** 1209",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Doja Cat feat. Drake, Mitski, Kendrick Lamar",
+        "work_title": "Cherry Bloom",
+        "amount": 57489.74,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Doja Cat Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 28744.87,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 28744.87,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+44 20 7946 1381"
+        ],
+        "urls": [
+          "https://ztxwsmzy.com/claim/ottmitxty"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 5390",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Laufey feat. Drake, Carly Rae Jepsen",
+        "work_title": "Sunset Frames",
+        "amount": 91681.15,
+        "publisher": [
+          "Republic Records"
+        ],
+        "writers": [
+          {
+            "name": "Laufey Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 45840.58,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 45840.58,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+91 22 555 1042"
+        ],
+        "urls": [
+          "https://iruftjggmk.com/claim/umlorrhdpd"
+        ],
+        "email": "p***@sonicrights.com",
+        "credit_card_number": "**** **** **** 3307",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Falling Through",
+        "amount": 39381.25,
+        "publisher": [
+          "Sony ATV"
+        ],
+        "writers": [
+          {
+            "name": "Logan Rivera",
+            "ipi": "00766789012",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 39381.25,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+27 11 555 1529"
+        ],
+        "urls": [
+          "https://miwjfhbyas.com/claim/nqybdp",
+          "https://themlc.com/claim/nqybdp"
+        ],
+        "email": "p***@indierights.co",
+        "credit_card_number": "**** **** **** 1668",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake feat. Sabrina Carpenter, Laufey\"",
+        "work_title": "Open Roads",
+        "amount": 36637.04,
+        "publisher": [
+          "RCA Records"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18318.52,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 18318.52,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://kwteoovdvc.com/claim/lzmgr",
+          "https://apraamcos.com.au/claim/lzmgr"
+        ],
+        "email": "c***@artistcare.com",
+        "credit_card_number": "**** **** **** 0499",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Drake Songwriter"
+        ]
+      },
+      {
+        "artist": "Coldplay feat. Drake",
+        "work_title": "A Better Place",
+        "amount": 51842.92,
+        "publisher": [
+          "Atlantic Records"
+        ],
+        "writers": [
+          {
+            "name": "Coldplay Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25921.46,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 25921.46,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+31 20 555 9878"
+        ],
+        "urls": [
+          "https://nagfddd.com/claim/akuafxds"
+        ],
+        "email": "p***@syncworks.org",
+        "credit_card_number": "**** **** **** 0626",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "The Last Call",
+        "amount": 86609.49,
+        "publisher": [
+          "Blue Note Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Theo Carter",
+            "ipi": "00622345678",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 86609.49,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (310) 555-2849"
+        ],
+        "urls": [
+          "https://fznspomwu.com/claim/fzddqkt",
+          "https://prsformusic.com/claim/fzddqkt"
+        ],
+        "email": "c***@indierights.co",
+        "credit_card_number": "**** **** **** 0622",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "Signal 47",
+        "amount": 49158.21,
+        "publisher": [
+          "Hopeless Records"
+        ],
+        "writers": [
+          {
+            "name": "Ava Thompson",
+            "ipi": "00311234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 16386.07,
+            "claimed": false
+          },
+          {
+            "name": "Leo Adams",
+            "ipi": "00544567890",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 16386.07,
+            "claimed": false
+          },
+          {
+            "name": "Soren Vale",
+            "ipi": "00400123456",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 16386.07,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://idlvaqt.com/claim/xwvbntyq",
+          "https://apraamcos.com.au/claim/xwvbntyq"
+        ],
+        "email": "c***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 2980",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake feat. Arctic Monkeys, The National, Yuna",
+        "work_title": "Electric Summer",
+        "amount": 42147.13,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21073.56,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 21073.56,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+44 20 7946 4310"
+        ],
+        "urls": [
+          "https://rjlpiqg.com/claim/fxrebvdbxt"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 7402",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Drake Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "Scarlet Lane",
+        "amount": 34563.27,
+        "publisher": [
+          "Young Turks"
+        ],
+        "writers": [
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 11521.09,
+            "claimed": false
+          },
+          {
+            "name": "Chloe Price",
+            "ipi": "00455678901",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 11521.09,
+            "claimed": false
+          },
+          {
+            "name": "Nico Hall",
+            "ipi": "00322345678",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 11521.09,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://ehouxtbsuhk.com/claim/dcglgy",
+          "https://socan.com/claim/dcglgy"
+        ],
+        "email": "c***@rightsagency.io",
+        "credit_card_number": "**** **** **** 7075",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Northbound",
+        "amount": 27645.77,
+        "publisher": [
+          "Universal Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Noah Patel",
+            "ipi": "00444567890",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 13822.88,
+            "claimed": false
+          },
+          {
+            "name": "Theo Carter",
+            "ipi": "00622345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 13822.88,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+91 22 555 5129"
+        ],
+        "urls": [
+          "https://fmxjqgwcmdq.com/claim/lnxxelbaiz",
+          "https://buma.nl/claim/lnxxelbaiz"
+        ],
+        "email": "c***@indierights.co",
+        "credit_card_number": "**** **** **** 0353",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Marina x Drake\"",
+        "work_title": "Ocean Lights",
+        "amount": 59043.91,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Marina Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 29521.96,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 29521.96,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://mqlefdjbn.com/claim/yopqqipdt"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 3380",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Cigarettes After Sex x Drake",
+        "work_title": "Signal 47",
+        "amount": 40865.79,
+        "publisher": [
+          "Skint Records"
+        ],
+        "writers": [
+          {
+            "name": "Cigarettes After Sex Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 20432.9,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 20432.9,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+27 11 555 8530"
+        ],
+        "urls": [
+          "https://jhmuqbqc.com/claim/yrvesbemrh",
+          "https://themlc.com/claim/yrvesbemrh"
+        ],
+        "email": "r***@labelhouse.net",
+        "credit_card_number": "**** **** **** 6421",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Suki Waterhouse feat. Dua Lipa, Drake, Haim",
+        "work_title": "Echoes of You",
+        "amount": 62223.78,
+        "publisher": [
+          "Universal Music Publishing"
+        ],
+        "writers": [
+          {
+            "name": "Suki Waterhouse Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31111.89,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 31111.89,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [
+          "+27 11 555 9456"
+        ],
+        "urls": [
+          "https://jjjhrfite.com/claim/sjjkogd",
+          "https://prsformusic.com/claim/sjjkogd"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 2331",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Airplane Mode",
+        "amount": 37321.35,
+        "publisher": [
+          "Def Jam"
+        ],
+        "writers": [
+          {
+            "name": "Isaac Green",
+            "ipi": "00688901234",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 37321.35,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://dvppkmept.com/claim/zfyvuobdza"
+        ],
+        "email": "r***@indierights.co",
+        "credit_card_number": "**** **** **** 8264",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "The Last Train",
+        "amount": 37280.46,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Isaac Green",
+            "ipi": "00688901234",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 37280.46,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+91 22 555 2220"
+        ],
+        "urls": [
+          "https://mcocgpnd.com/claim/xiypnq"
+        ],
+        "email": "p***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 6749",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Kaytranada feat. Carly Rae Jepsen, Drake\"",
+        "work_title": "Static Bloom",
+        "amount": 46431.99,
+        "publisher": [
+          "Island Records"
+        ],
+        "writers": [
+          {
+            "name": "Kaytranada Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 23216.0,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 23216.0,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (212) 555-2754"
+        ],
+        "urls": [
+          "https://ivvhuxx.com/claim/gkfbitb"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 8119",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Sam Smith feat. Drake, BTS",
+        "work_title": "Sundown Motel",
+        "amount": 17548.8,
+        "publisher": [
+          "RCA Records"
+        ],
+        "writers": [
+          {
+            "name": "Sam Smith Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8774.4,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 8774.4,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [],
+        "urls": [
+          "https://vcssifahhky.com/claim/wtyxoz",
+          "https://prsformusic.com/claim/wtyxoz"
+        ],
+        "email": "c***@indierights.co",
+        "credit_card_number": "**** **** **** 7815",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Taylor Swift feat. Drake, Raye, Yuna\"",
+        "work_title": "Signal Fire",
+        "amount": 26281.1,
+        "publisher": [
+          "Polydor Records"
+        ],
+        "writers": [
+          {
+            "name": "Taylor Swift Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 13140.55,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 13140.55,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+91 22 555 9963"
+        ],
+        "urls": [
+          "https://dtlomj.com/claim/cigon"
+        ],
+        "email": "c***@syncworks.org",
+        "credit_card_number": "**** **** **** 2056",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake feat. Sia\"",
+        "work_title": "Warm Static",
+        "amount": 44183.36,
+        "publisher": [
+          "Big Beat"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 22091.68,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 22091.68,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+27 11 555 6454"
+        ],
+        "urls": [
+          "https://uebrdiuhdcrj.com/claim/fvgfw"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 0977",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Drake Songwriter"
+        ]
+      },
+      {
+        "artist": "Lorde feat. Drake",
+        "work_title": "Blue Design",
+        "amount": 82297.89,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Lorde Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 41148.94,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 41148.94,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+27 11 555 9605"
+        ],
+        "urls": [
+          "https://pxymxn.com/claim/aoexiogy"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 4505",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Everyday Echoes",
+        "amount": 93029.6,
+        "publisher": [
+          "Capitol Records"
+        ],
+        "writers": [
+          {
+            "name": "Rhea Wood",
+            "ipi": "00589012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 31009.87,
+            "claimed": false
+          },
+          {
+            "name": "Theo Carter",
+            "ipi": "00622345678",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 31009.87,
+            "claimed": false
+          },
+          {
+            "name": "Isaac Green",
+            "ipi": "00688901234",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 31009.87,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://rfspieqa.com/claim/iqfpgdlu"
+        ],
+        "email": "p***@musiclabel.com",
+        "credit_card_number": "**** **** **** 2986",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Window Seat",
+        "amount": 24632.91,
+        "publisher": [
+          "Polydor Records"
+        ],
+        "writers": [
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 24632.91,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [],
+        "urls": [
+          "https://xagsdftfhy.com/claim/spvdp"
+        ],
+        "email": "r***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 1070",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Lapsley feat. Bruno Mars, Gorillaz, Drake\"",
+        "work_title": "Wildfire",
+        "amount": 38905.01,
+        "publisher": [
+          "Skint Records"
+        ],
+        "writers": [
+          {
+            "name": "Lapsley Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 19452.5,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 19452.5,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+1 (310) 555-6423"
+        ],
+        "urls": [
+          "https://qxwecgg.com/claim/fhegr"
+        ],
+        "email": "c***@rightsagency.io",
+        "credit_card_number": "**** **** **** 1840",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Deep Water",
+        "amount": 48772.09,
+        "publisher": [
+          "Parlophone"
+        ],
+        "writers": [
+          {
+            "name": "Mila Reed",
+            "ipi": "00533456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 24386.04,
+            "claimed": false
+          },
+          {
+            "name": "Kai Morgan",
+            "ipi": "00266789012",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 24386.04,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://vpmbfn.com/claim/ofieqzs"
+        ],
+        "email": "p***@artistcare.com",
+        "credit_card_number": "**** **** **** 0557",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Love in Stereo",
+        "amount": 63778.63,
+        "publisher": [
+          "Aesir Music"
+        ],
+        "writers": [
+          {
+            "name": "Nico Hall",
+            "ipi": "00322345678",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 63778.63,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+1 (310) 555-8243"
+        ],
+        "urls": [
+          "https://lcpopjskrkik.com/claim/pbfmt"
+        ],
+        "email": "c***@musiclabel.com",
+        "credit_card_number": "**** **** **** 7115",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake x Phoebe Bridgers",
+        "work_title": "Gold Dust",
+        "amount": 55710.61,
+        "publisher": [
+          "Sub Pop"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 27855.3,
+            "claimed": false
+          },
+          {
+            "name": "Jules Carter",
+            "ipi": "00601234567",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 27855.3,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+91 22 555 4305"
+        ],
+        "urls": [
+          "https://ymvhwzm.com/claim/tilqirtgtg"
+        ],
+        "email": "c***@artistcare.com",
+        "credit_card_number": "**** **** **** 0916",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Drake Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "Castle on the Hill",
+        "amount": 39445.89,
+        "publisher": [
+          "Columbia Records"
+        ],
+        "writers": [
+          {
+            "name": "Pia Ford",
+            "ipi": "00377890123",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 19722.94,
+            "claimed": false
+          },
+          {
+            "name": "Logan Rivera",
+            "ipi": "00766789012",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 19722.94,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+1 (212) 555-9625"
+        ],
+        "urls": [
+          "https://uenyxcbqry.com/claim/yfelmvkwus"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 9765",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Peter Pan",
+        "amount": 34569.59,
+        "publisher": [
+          "Columbia Records"
+        ],
+        "writers": [
+          {
+            "name": "Nico Hall",
+            "ipi": "00322345678",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 11523.2,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 11523.2,
+            "claimed": false
+          },
+          {
+            "name": "Ari Sanchez",
+            "ipi": "00711234567",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 11523.2,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://vwnexn.com/claim/trygo"
+        ],
+        "email": "c***@royaltyhub.com",
+        "credit_card_number": "**** **** **** 0703",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake feat. Laufey\"",
+        "work_title": "Signal Fire",
+        "amount": 64676.57,
+        "publisher": [
+          "Def Jam"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 32338.28,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 32338.28,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [
+          "+27 11 555 2050"
+        ],
+        "urls": [
+          "https://tepwviab.com/claim/scdvj"
+        ],
+        "email": "r***@syncworks.org",
+        "credit_card_number": "**** **** **** 0011",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Drake Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Gorillaz feat. Harry Styles, Drake, Calvin Harris\"",
+        "work_title": "All The Same",
+        "amount": 54853.17,
+        "publisher": [
+          "XL Recordings"
+        ],
+        "writers": [
+          {
+            "name": "Gorillaz Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 27426.58,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 27426.58,
+            "claimed": false
+          }
+        ],
+        "source": "BUMA_STEMRA",
+        "phone_numbers": [
+          "+31 20 555 8750"
+        ],
+        "urls": [
+          "https://vzhoyeljch.com/claim/pextbyj"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 7255",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake feat. Janelle Monae, Doja Cat, Kali Uchis\"",
+        "work_title": "The Solstice",
+        "amount": 71699.02,
+        "publisher": [
+          "RCA Records"
+        ],
+        "writers": [
+          {
+            "name": "Drake Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35849.51,
+            "claimed": false
+          },
+          {
+            "name": "Ari Vale",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 35849.51,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+31 20 555 1396"
+        ],
+        "urls": [
+          "https://qfyvpddektl.com/claim/kgisdybp"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 3034",
+        "matched_by": [
+          "artist",
+          "writer"
+        ],
+        "matched_writers": [
+          "Drake Songwriter"
+        ]
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "King of the Road",
+        "amount": 94006.85,
+        "publisher": [
+          "Parlophone"
+        ],
+        "writers": [
+          {
+            "name": "Sofia Kim",
+            "ipi": "00755678901",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 94006.85,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [
+          "+49 30 555 4815"
+        ],
+        "urls": [
+          "https://wwemrqaop.com/claim/fqgvha"
+        ],
+        "email": "c***@rightsagency.io",
+        "credit_card_number": "**** **** **** 7582",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Kendrick Lamar feat. Drake",
+        "work_title": "Daylight Release",
+        "amount": 8063.05,
+        "publisher": [
+          "Kobalt Music"
+        ],
+        "writers": [
+          {
+            "name": "Kendrick Lamar Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4031.52,
+            "claimed": false
+          },
+          {
+            "name": "Iris Stone",
+            "ipi": "00823456789",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 4031.52,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+27 11 555 9038"
+        ],
+        "urls": [
+          "https://enbxvfko.com/claim/voxaoqh"
+        ],
+        "email": "r***@publishinggroup.com",
+        "credit_card_number": "**** **** **** 6076",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "Long Way Home",
+        "amount": 86879.36,
+        "publisher": [
+          "Sub Pop"
+        ],
+        "writers": [
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 28959.79,
+            "claimed": false
+          },
+          {
+            "name": "Soren Vale",
+            "ipi": "00400123456",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 28959.79,
+            "claimed": false
+          },
+          {
+            "name": "Lena Walker",
+            "ipi": "00599012345",
+            "ownership_share": 33.333333333333336,
+            "unclaimed_amount": 28959.79,
+            "claimed": false
+          }
+        ],
+        "source": "PRS_UK_FEED",
+        "phone_numbers": [],
+        "urls": [
+          "https://dccxjakcgh.com/claim/whmmhgdyca",
+          "https://prsformusic.com/claim/whmmhgdyca"
+        ],
+        "email": "r***@rightsagency.io",
+        "credit_card_number": "**** **** **** 3596",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Muna feat. Jon Bellion, Drake, Tinashe\"",
+        "work_title": "Tightrope",
+        "amount": 87415.88,
+        "publisher": [
+          "Mosaert Label"
+        ],
+        "writers": [
+          {
+            "name": "Muna Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 43707.94,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 43707.94,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://fzzsncdxt.com/claim/odtnynan"
+        ],
+        "email": "r***@musiclabel.com",
+        "credit_card_number": "**** **** **** 7410",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Cigarettes After Sex x Drake\"",
+        "work_title": "The Last Train",
+        "amount": 56011.9,
+        "publisher": [
+          "Island Records"
+        ],
+        "writers": [
+          {
+            "name": "Cigarettes After Sex Songwriter",
+            "ipi": "00590123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 28005.95,
+            "claimed": false
+          },
+          {
+            "name": "Sasha Reed",
+            "ipi": "00712345678",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 28005.95,
+            "claimed": false
+          }
+        ],
+        "source": "APRA_AMCOS",
+        "phone_numbers": [
+          "+1 (212) 555-8438"
+        ],
+        "urls": [
+          "https://wocfej.com/claim/uqmbb"
+        ],
+        "email": "r***@indierights.co",
+        "credit_card_number": "**** **** **** 5094",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "\"Drake\"",
+        "work_title": "Sundial Heart",
+        "amount": 81644.96,
+        "publisher": [
+          "Kobalt Music"
+        ],
+        "writers": [
+          {
+            "name": "Maya Chen",
+            "ipi": "00633456789",
+            "ownership_share": 100.0,
+            "unclaimed_amount": 81644.96,
+            "claimed": false
+          }
+        ],
+        "source": "SESAC_DIGITAL",
+        "phone_numbers": [],
+        "urls": [
+          "https://wgttwjpmrd.com/claim/acwbmmk",
+          "https://apraamcos.com.au/claim/acwbmmk"
+        ],
+        "email": "c***@musiclabel.com",
+        "credit_card_number": "**** **** **** 8016",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      },
+      {
+        "artist": "Drake",
+        "work_title": "Scarlet Lane",
+        "amount": 41343.32,
+        "publisher": [
+          "Mosaert Label"
+        ],
+        "writers": [
+          {
+            "name": "Jordan Lee",
+            "ipi": "00400123456",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 20671.66,
+            "claimed": false
+          },
+          {
+            "name": "Leo Adams",
+            "ipi": "00544567890",
+            "ownership_share": 50.0,
+            "unclaimed_amount": 20671.66,
+            "claimed": false
+          }
+        ],
+        "source": "ASCAP_MATCH",
+        "phone_numbers": [],
+        "urls": [
+          "https://ljtwdmuu.com/claim/kmopbnrmc"
+        ],
+        "email": "r***@artistcare.com",
+        "credit_card_number": "**** **** **** 9371",
+        "matched_by": [
+          "artist"
+        ],
+        "matched_writers": []
+      }
+    ],
+    "summary": {
+      "writer_total_unclaimed": 2026894.7,
+      "query_total_unclaimed": 2026894.7,
+      "records_found": 42
+    },
+    "accessed_by": "a***@alueducation.com",
+    "accessed_at": "2026-05-24T22:32:54+00:00"
+  }
+]
